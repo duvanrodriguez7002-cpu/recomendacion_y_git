@@ -1,92 +1,200 @@
+/* RESET */
+
 *{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    font-family: Arial, Helvetica, sans-serif;
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: Arial, Helvetica, sans-serif;
 }
+
+
+/* BODY */
 
 body{
-    background:#f2f2f2;
+background:#f5f7fb;
+min-height:100vh;
+display:flex;
+flex-direction:column;
+align-items:center;
 }
 
+
+/* HEADER */
+
 header{
-    background:#111;
-    color:white;
-    text-align:center;
-    padding:30px;
+text-align:center;
+margin-top:40px;
+margin-bottom:30px;
+}
+
+header h1{
+font-size:32px;
+color:#222;
 }
 
 header p{
-    margin-top:10px;
-    color:#bbb;
+color:#666;
+margin-top:10px;
 }
 
-main{
-    display:flex;
-    justify-content:center;
-    align-items:center;
-    gap:40px;
-    padding:40px;
-    flex-wrap:wrap;
-}
 
-.imagen img{
-    width:420px;
-    border-radius:10px;
-    box-shadow:0 10px 20px rgba(0,0,0,0.2);
-}
+/* FORMULARIO */
 
 .formulario{
-    background:white;
-    padding:30px;
-    border-radius:10px;
-    width:350px;
-    box-shadow:0 10px 20px rgba(0,0,0,0.1);
+background:white;
+padding:25px;
+border-radius:10px;
+box-shadow:0 6px 20px rgba(0,0,0,0.1);
+width:320px;
 }
 
 form{
-    display:flex;
-    flex-direction:column;
+display:flex;
+flex-direction:column;
 }
 
 label{
-    margin-top:15px;
-    margin-bottom:5px;
-    font-weight:bold;
+margin-top:10px;
+font-weight:bold;
+font-size:14px;
 }
 
-input, select{
-    padding:10px;
-    border-radius:6px;
-    border:1px solid #ccc;
+input,select{
+margin-top:5px;
+padding:10px;
+border-radius:6px;
+border:1px solid #ccc;
+font-size:14px;
 }
+
+input:focus,select:focus{
+outline:none;
+border-color:#2a7cff;
+}
+
+
+/* BOTON */
 
 button{
-    margin-top:20px;
-    padding:12px;
-    border:none;
-    border-radius:6px;
-    background:#0077ff;
-    color:white;
-    font-size:16px;
-    cursor:pointer;
+margin-top:15px;
+padding:12px;
+border:none;
+border-radius:8px;
+background:#2a7cff;
+color:white;
+font-weight:bold;
+cursor:pointer;
+transition:0.3s;
 }
 
 button:hover{
-    background:#005fd1;
+background:#1c5ed6;
 }
 
-#resultado{
-    margin-top:20px;
-    font-size:18px;
-    font-weight:bold;
-    color:#333;
+
+/* SALUDO */
+
+#saludo{
+margin-top:30px;
+color:#333;
 }
+
+
+/* CONTENEDOR DE PRODUCTOS */
+
+.contenedor{
+
+margin-top:30px;
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+gap:25px;
+
+width:80%;
+
+max-width:1000px;
+
+}
+
+
+/* TARJETAS */
+
+.tarjeta{
+
+background:white;
+
+border-radius:12px;
+
+overflow:hidden;
+
+box-shadow:0 5px 15px rgba(0,0,0,0.15);
+
+cursor:pointer;
+
+transition:0.3s;
+
+}
+
+.tarjeta:hover{
+
+transform:translateY(-5px);
+
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+
+}
+
+
+/* IMAGEN */
+
+.tarjeta img{
+
+width:100%;
+
+height:200px;
+
+object-fit:cover;
+
+}
+
+
+/* TITULO */
+
+.tarjeta h3{
+
+margin:10px;
+
+font-size:18px;
+
+color:#222;
+
+}
+
+
+/* DESCRIPCION */
+
+.tarjeta p{
+
+margin:0 10px 10px 10px;
+
+font-size:14px;
+
+color:#666;
+
+}
+
+
+/* FOOTER */
 
 footer{
-    text-align:center;
-    padding:20px;
-    margin-top:30px;
-    background:#111;
-    color:white;
+
+margin-top:40px;
+
+padding:20px;
+
+font-size:13px;
+
+color:#777;
+
 }

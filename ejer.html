@@ -2,66 +2,67 @@
 <html lang="es">
 
 <head>
-    <meta charset="UTF-8">
-    <title>Sistema de Recomendación</title>
-    <link rel="stylesheet" href="ejer.css">
+
+<meta charset="UTF-8">
+<title>Sistema de Recomendación de Productos</title>
+
+<link rel="stylesheet" href="ejer.css">
+
 </head>
 
 <body>
 
-    <header>
-        <h1>Sistema de Recomendación</h1>
-        <p>Encuentra películas o productos según tus preferencias</p>
-    </header>
+<header>
 
-    <main>
+<h1>Sistema Inteligente de Recomendación</h1>
 
-        <section class="imagen">
-            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba" alt="cine">
-        </section>
+<p>Selecciona un producto para recibir recomendaciones</p>
 
-        <section class="formulario">
+</header>
 
-            <form id="formSistema">
 
-                <label>Nombre</label>
-                <input type="text" id="nombre" required>
+<section class="formulario">
 
-                <label>Género de película</label>
-                <select id="genero">
-                    <option value="">Selecciona un género</option>
-                    <option value="accion">Acción</option>
-                    <option value="comedia">Comedia</option>
-                    <option value="drama">Drama</option>
-                    <option value="ciencia_ficcion">Ciencia ficción</option>
-                    <option value="terror">Terror</option>
-                </select>
+<form id="formSistema">
 
-                <label>Producto comprado</label>
-                <select id="producto">
-                    <option value="">Selecciona un producto</option>
-                    <option value="celular">Celular</option>
-                    <option value="portatil">Portátil</option>
-                    <option value="televisor">Televisor</option>
-                    <option value="libro">Libro</option>
-                    <option value="consola">Consola</option>
-                </select>
+<label>Nombre del usuario</label>
+<input type="text" id="nombre" placeholder="Escribe tu nombre" required>
 
-                <button type="submit">Obtener recomendación</button>
+<label>Producto comprado</label>
 
-            </form>
+<select id="producto">
 
-            <div id="resultado"></div>
+<option value="">Seleccionar producto</option>
 
-        </section>
+<option value="celular">Celular</option>
 
-    </main>
+<option value="portatil">Portátil</option>
 
-    <footer>
-        <p>Proyecto de sistema de recomendación</p>
-    </footer>
+<option value="consola">Videojuegos / Consola</option>
 
-    <script src="ejer.js"></script>
+</select>
+
+<button type="submit">Obtener recomendaciones</button>
+
+</form>
+
+</section>
+
+
+<h2 id="saludo"></h2>
+
+
+<section id="resultado" class="contenedor"></section>
+
+
+<footer>
+
+<p>Sistema de recomendación - Proyecto académico</p>
+
+</footer>
+
+
+<script src="ejer.js"></script>
 
 </body>
 
