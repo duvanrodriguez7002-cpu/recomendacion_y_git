@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Sistema de Recomendación</title>
+    <link rel="stylesheet" href="ejer.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Sistema de Recomendación</h1>
+        <p>Encuentra películas o productos según tus preferencias</p>
+    </header>
+
+    <main>
+
+        <section class="imagen">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba" alt="cine">
+        </section>
+
+        <section class="formulario">
+
+            <form id="formSistema">
+
+                <label>Nombre</label>
+                <input type="text" id="nombre" required>
+
+                <label>Género de película</label>
+                <select id="genero">
+                    <option value="">Selecciona un género</option>
+                    <option value="accion">Acción</option>
+                    <option value="comedia">Comedia</option>
+                    <option value="drama">Drama</option>
+                    <option value="ciencia_ficcion">Ciencia ficción</option>
+                    <option value="terror">Terror</option>
+                </select>
+
+                <label>Producto comprado</label>
+                <select id="producto">
+                    <option value="">Selecciona un producto</option>
+                    <option value="celular">Celular</option>
+                    <option value="portatil">Portátil</option>
+                    <option value="televisor">Televisor</option>
+                    <option value="libro">Libro</option>
+                    <option value="consola">Consola</option>
+                </select>
+
+                <button type="submit">Obtener recomendación</button>
+
+            </form>
+
+            <div id="resultado"></div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Proyecto de sistema de recomendación</p>
+    </footer>
+
+    <script src="ejer.js"></script>
+
+</body>
+
+</html>
